@@ -1,4 +1,4 @@
-import{a as C,b as E,c as w}from"./chunk-I3K3S3P2.js";import{a as h,e as O}from"./chunk-5U2UU6YY.js";var G=C+`
+import{a as C,b as E,c as w}from"./chunk-QPDKIXBM.js";import{a as h,e as O}from"./chunk-KEJLR5MF.js";var G=C+`
 uniform sampler2D from,to,field;uniform float t,wet,full,paint;
 const vec2 BOX=vec2(1040.,800.);
 float map(vec2 p){vec2 k=vec2(.004,0.);return .25*(texture2D(field,p+k.xy).r+texture2D(field,p-k.xy).r+texture2D(field,p+k.yx).r+texture2D(field,p-k.yx).r);} // 8-bit steps, smoothed
